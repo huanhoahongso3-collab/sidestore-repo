@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>My SideStore / AltStore Repo</title>
+  <style>
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      max-width: 640px;
+      margin: 48px auto;
+      padding: 0 20px;
+      background: #0d1117;
+      color: #e6edf3;
+    }
+    h1 { font-size: 1.6rem; margin-bottom: 0.4rem; }
+    p { color: #8b949e; }
+    .url-box {
+      background: #161b22;
+      border: 1px solid #30363d;
+      border-radius: 8px;
+      padding: 12px 14px;
+      font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+      font-size: 0.85rem;
+      word-break: break-all;
+      margin: 16px 0;
+    }
+    .buttons { display: flex; gap: 10px; flex-wrap: wrap; margin-bottom: 24px; }
+    a.btn, button.btn {
+      display: inline-block;
+      padding: 10px 16px;
+      border-radius: 8px;
+      text-decoration: none;
+      font-weight: 600;
+      font-size: 0.9rem;
+      cursor: pointer;
+      border: none;
+    }
+    .sidestore { background: #6b4ce6; color: #fff; }
+    .altstore { background: #1e8fc7; color: #fff; }
+    .copy { background: #21262d; color: #e6edf3; border: 1px solid #30363d; }
+    ul { line-height: 1.8; color: #c9d1d9; }
+  </style>
+</head>
+<body>
+  <h1>My SideStore / AltStore Repo</h1>
+  <p>Personal source with fast access to your apps and auto-tracked WQ Files.</p>
+  <div class="url-box" id="repo-url">https://huanhoahongso3-collab.github.io/sidestore-repo/source.json</div>
+  <div class="buttons">
+    <a class="btn sidestore" href="sidestore://source?url=https://huanhoahongso3-collab.github.io/sidestore-repo/source.json">Add to SideStore</a>
+    <a class="btn altstore" href="altstore://source?url=https://huanhoahongso3-collab.github.io/sidestore-repo/source.json">Add to AltStore</a>
+    <button class="btn copy" onclick="navigator.clipboard.writeText(document.getElementById('repo-url').textContent).then(() => this.textContent = 'Copied!')">Copy URL</button>
+  </div>
+  <h2>Apps</h2>
+  <ul>
+    <li><strong>ibisPaint X</strong> — 14.0.0</li>
+    <li><strong>Spotify (EeveeSpotify)</strong> — 9.1.0</li>
+    <li><strong>YouTube (YTPlus)</strong> — 21.18.4</li>
+    <li><strong>WQ Files</strong> — auto-updated from kolbicz/WQFiles releases</li>
+  </ul>
+</body>
+</html>

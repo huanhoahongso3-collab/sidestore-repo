@@ -1,0 +1,119 @@
+{
+  "name": "My SideStore Repo",
+  "identifier": "com.huanhoahongso3.sidestore",
+  "subtitle": "Personal AltStore / SideStore source",
+  "description": "Fast-access source hosting ibisPaint X, EeveeSpotify, YouTube (YTPlus), and auto-tracked WQ Files.",
+  "sourceURL": "https://huanhoahongso3-collab.github.io/sidestore-repo/source.json",
+  "website": "https://github.com/huanhoahongso3-collab/sidestore-repo",
+  "tintColor": "#1E8FC7",
+  "featuredApps": [
+    "cz.kolbi.wqfiles",
+    "com.spotify.client",
+    "com.google.ios.youtube"
+  ],
+  "apps": [
+    {
+      "name": "ibisPaint X",
+      "bundleIdentifier": "jp.ne.ibis.ibisPaintX",
+      "developerName": "ibis inc. / LeTi",
+      "subtitle": "ibisPaint X++ 14.0.0",
+      "localizedDescription": "Drawing and illustration app (ibisPaint X++ build).",
+      "iconURL": "https://huanhoahongso3-collab.github.io/sidestore-repo/assets/ibispaint.jpg",
+      "tintColor": "#00A0E9",
+      "category": "photo-video",
+      "versions": [
+        {
+          "version": "14.0.0",
+          "buildVersion": "14.0.0.4",
+          "date": "2026-05-28",
+          "localizedDescription": "Initial release added to repo.",
+          "downloadURL": "https://github.com/huanhoahongso3-collab/autosignipacert/releases/download/ipa/ibis.Paint.X++_14.0.0_15.0_LeTi.ipa",
+          "size": 49393520,
+          "minOSVersion": "15.0"
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {}
+      }
+    },
+    {
+      "name": "Spotify",
+      "bundleIdentifier": "com.spotify.client",
+      "developerName": "Spotify / EeveeSpotify",
+      "subtitle": "EeveeSpotify 9.1.0",
+      "localizedDescription": "Spotify with EeveeSpotify enhancements.",
+      "iconURL": "https://huanhoahongso3-collab.github.io/sidestore-repo/assets/spotify.jpg",
+      "tintColor": "#1DB954",
+      "category": "entertainment",
+      "versions": [
+        {
+          "version": "9.1.0",
+          "buildVersion": "910001151",
+          "date": "2026-05-28",
+          "localizedDescription": "Initial release added to repo.",
+          "downloadURL": "https://github.com/huanhoahongso3-collab/autosignipacert/releases/download/ipa/EeveeSpotify-9.1.0.ipa",
+          "size": 92011146,
+          "minOSVersion": "16.1"
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {}
+      }
+    },
+    {
+      "name": "YouTube",
+      "bundleIdentifier": "com.google.ios.youtube",
+      "developerName": "Google / YTPlus",
+      "subtitle": "YouTube YTPlus 21.18.4 (iOS 16+)",
+      "localizedDescription": "YouTube with YTPlus tweaks for iOS 16 and newer.",
+      "iconURL": "https://huanhoahongso3-collab.github.io/sidestore-repo/assets/youtube.jpg",
+      "tintColor": "#FF0000",
+      "category": "entertainment",
+      "versions": [
+        {
+          "version": "21.18.4",
+          "buildVersion": "21.18.4",
+          "date": "2026-11-05",
+          "localizedDescription": "Initial release added to repo.",
+          "downloadURL": "https://github.com/huanhoahongso3-collab/autosignipacert/releases/download/ipa/YouTube_21.18.4_YTPlus_iOS16.x.ipa",
+          "size": 149890977,
+          "minOSVersion": "16.0"
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {}
+      }
+    },
+    {
+      "name": "WQ Files",
+      "bundleIdentifier": "cz.kolbi.wqfiles",
+      "developerName": "kolbicz",
+      "subtitle": "File manager for iOS 15 to 27 (worse_query, hotd0g)",
+      "localizedDescription": "File browser, app data manager and cache cleaner for iOS 15 to 27, built on the worse_query and hotd0g sandbox escapes. No jailbreak and no kernel exploit.\n\n• Browse every app's data container, app groups, extension and daemon containers\n• Plist editor and hex viewer/editor; edits are backed up first\n• Select, move across apps, compress and extract ZIPs; import files and whole folders\n• Syntax highlighting, SQLite viewer and media player\n• Back up, restore and clear app data; AirDrop backups as ZIP\n• Cache cleaner\n• Shortcuts actions for files, cache cleaning and app backups (iOS 16+)",
+      "iconURL": "https://raw.githubusercontent.com/kolbicz/WQFiles/main/icons/AppIcon1024.png",
+      "tintColor": "#1E8FC7",
+      "category": "utilities",
+      "versions": [
+        {
+          "version": "0.9.90",
+          "buildVersion": "144",
+          "date": "2026-12-22",
+          "localizedDescription": "A pie chart shows what takes up space in a folder. Importing a folder can merge into an existing one. Search in text files, a compact list with one line per item, WebP pictures and animated GIFs. Library/Caches and Preferences open again on iOS 27.2 and later.",
+          "downloadURL": "https://github.com/kolbicz/WQFiles/releases/download/v0.9.90/WQFiles.ipa",
+          "size": 4304521,
+          "minOSVersion": "15.0"
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [
+          "com.apple.security.application-groups"
+        ],
+        "privacy": {}
+      }
+    }
+  ],
+  "news": []
+}
